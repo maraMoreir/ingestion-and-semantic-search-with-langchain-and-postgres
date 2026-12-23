@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+/venv
+/.venv
+__pycache__
+
+# A extensão Local History do VS Code guarda aqui cópias do .env
+.history/
+
+# Estado e permissões locais do agente
+State.local.md
+.claude/settings.local.json
